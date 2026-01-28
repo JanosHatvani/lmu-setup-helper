@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+
+      <meta charset="UTF-8">
+      <link rel="stylesheet" href="style.css">
+      <title>LMU GT3 Teljes Setup Táblázat</title>
+
+</head>
+<body>
+      <div class="mainpage" >
+
+        <div id="startPanel" class="panel">
+
+            <h2>Setups</h2>
+
+            <div class="form-group">
+              <input type="file" id="fileInput" accept=".json">
+              <span id="fileName" style="display: none;"></span>
+            </div>
+            
+            <button id="start" class="primaryBtn" onclick="openUploadButton()">Setupok betöltése</button>
+
+        </div>
+
+      </div>
+
+      <div class="setupcartrackselector" style="display:none;">
+
+          <div class="setupselectors" >
+
+            <div class="setupbuttons">
+
+              <button class="startpanelbutton" onclick="startpanelButton()">Kezdőlap</button>
+
+              <button class="setupeditorbutton" onclick="openSetupEditor()">Szerkesztő Megnyitása</button>
+
+              <button class="setupdownloadbutton" onclick="downloadsetup()">Setup Letöltése</button>
+
+
+            </div>
+
+              <label for="carSelect">Autó:</label>  
+
+                <select id="carSelector">
+
+                      <option value="">Mind</option>
+                      <option value='BMW M4 LMGT3'>BMW M4 LMGT3</option>
+                      <option value='Porsche 911 LMGT3 R (992)'>Porsche 911 LMGT3 R (992)</option>
+                      <option value='Ferrari 296 LMGT3'>Ferrari 296 LMGT3</option>
+                      <option value='Aston Martin Vantage LMGT3'>Aston Martin Vantage LMGT3</option>
+                      <option value='Ford Mustang LMGT3'>Ford Mustang LMGT3</option>
+                      <option value='Corvette C8.R LMGT3'>Corvette C8.R LMGT3</option>
+                      <option value='Lexus RC F LMGT3'>Lexus RC F LMGT3</option>
+
+                </select>
+
+              <label for="trackSelect">Pálya:</label>
+
+                <select id="trackSelector">
+
+                      <option value="">Mind</option>
+                      <option value='Le Mans'>Le Mans</option>
+                      <option value='Spa'>Spa</option>
+                      <option value='Imola'>Imola</option>
+                      <option value='Sebring'>Sebring</option>
+                      <option value='Monza'>Monza</option>
+                      <option value='Bahrain'>Bahrain</option>
+                      <option value='Fuji'>Fuji</option>
+                      <option value='Portimão'>Portimão</option>
+                      <option value='COTA'>COTA</option>
+                      <option value='Interlagos'>Interlagos</option>
+                      <option value='Qatar'>Qatar</option>
+
+                </select>
+          
+        </div>
+
+        <div class="carsetupdisplay" style="display:none";>
+
+          <div id="setupTableContainer">
+            
+            <table>
+
+                <thead>
+
+                  <tr style="text-align: right;">
+
+                    <th></th>
+                    <th>Track</th>
+                    <th>Car</th>
+                    <th>Fuel Load (L)</th>
+                    <th>Fuel Ratio</th>
+                    <th>Engine Mixture</th>
+                    <th>Rev Limiter</th>
+                    <th>Water radiator cover</th>
+                    <th>Oil radiator cover</th>
+                    <th>TC Level</th>
+                    <th>TC Power Cut</th>
+                    <th>TC Slip Angle</th>
+                    <th>ABS</th>
+                    <th>Gear Ratio Set</th>
+                    <th>Tire Compound</th>
+                    <th>Front Tire Pressure (kPa)</th>
+                    <th>Rear Tire Pressure (kPa)</th>
+                    <th>Front Camber</th>
+                    <th>Rear Camber</th>
+                    <th>Brake Bias</th>
+                    <th>Brake Ducts (F/R)</th>
+                    <th>Max Pedal Force</th>
+                    <th>Front Spring Rate</th>
+                    <th>Rear Spring Rate</th>
+                    <th>Front Ride Height</th>
+                    <th>Rear Ride Height</th>
+                    <th>Front Packers</th>
+                    <th>Rear Packers</th>
+                    <th>Front Toe-in</th>
+                    <th>Rear Toe-in</th>
+                    <th>Front Anti-roll bar</th>
+                    <th>Rear Anti-roll bar</th>
+                    <th>Front Wing</th>
+                    <th>Rear Wing</th>
+                    <th>Wheel Range (Lock)</th>
+                    <th>Differential Power</th>
+                    <th>Differential Coast</th>
+                    <th>Preload</th>
+                    <th>Race Strategy</th>
+                    <th>Strengths</th>
+                    <th>Weaknesses</th>
+
+                  </tr>
+
+                </thead>
+
+                <tbody id="setupTableBody">
+
+                  <!-- A setup adatok sorai ide kerülnek betöltésre JavaScript segítségével -->
+
+                </tbody>
+            </table>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    <div id="setupEditor" class="setupeditor" style="display:none;">
+        <div class="editorcontent">
+            
+            <h2>Setup Szerkesztő</h2>
+
+            <div class="editor-actions">
+                <button onclick="closeSetupEditor()">Kilépés</button>
+                <button onclick="savesetups()">Mentés</button>
+            </div>
+
+            <div id="setupEditorContent">
+                <!-- dinamikus tartalom -->
+            </div>              
+            
+        </div>
+    </div>
+
+</body>
+
+      <script src="setup.js"></script>
+
+</html>

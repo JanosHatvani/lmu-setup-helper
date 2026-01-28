@@ -1,0 +1,419 @@
+body{    
+    background: #2a2a40;
+}
+
+/* ===== MAIN CONTAINER ===== */
+.container {
+  max-width: 90%;
+  margin: 40px auto;
+  padding: 25px;
+  background: #2a2a40;
+  border-radius: 18px;
+  box-shadow:
+    0 8px 20px rgba(0,0,0,0.6),
+    inset 0 0 0 1px #3a3a60;
+  color: white;
+  font-family: 'Arial', sans-serif;
+}
+
+#mainpage {
+  flex: 1;
+  padding: 25px;
+  overflow-x: hidden;
+  overflow-y: visible; 
+}
+
+#startPanel {
+  background: #444466;
+  padding: 30px 25px;
+  border-radius: 15px;
+  width: 350px;
+  margin: 50px auto;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.5);
+}
+
+#startPanel h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #00ff99;
+  font-weight: 600;
+}
+
+/* Form group alap */
+.form-group {
+  margin-bottom: 15px;
+}
+
+/* Input mezők */
+#startPanel input[type="number"],
+#startPanel input[type="text"],
+#startPanel select {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid #444466;
+  background: #1e1e2f;
+  color: white;
+  font-size: 14px;
+  margin-top: 5px;
+  box-sizing: border-box;
+  transition: 0.2s;
+}
+
+#startPanel input[type="number"]:focus,
+#startPanel input[type="text"]:focus,
+#startPanel select:focus {
+  outline: none;
+  border-color: #00ff99;
+  box-shadow: 0 0 5px #00ff99;
+}
+
+/* Checkbox */
+#startPanel input[type="checkbox"] {
+  transform: scale(1.2);
+  margin-left: 10px;
+  cursor: pointer;
+}
+
+/* Select */
+#startPanel select {
+  appearance: none; /* natív nyíl eltüntetés */
+  background: #1e1e2f url("data:image/svg+xml,%3Csvg fill='white' height='12' viewBox='0 0 24 24' width='12' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M7 10l5 5 5-5z'/%3E%3Cpath d='M0 0h24v24H0z' fill='none'/%3E%3C/svg%3E") no-repeat right 10px center;
+  background-size: 12px;
+  cursor: pointer;
+  margin-top: 15px
+}
+
+.form-group {
+  margin-bottom: 15px;
+}
+
+#start.primaryBtn {
+  width: 100%;
+  padding: 12px 0;
+  font-size: 16px;
+  border-radius: 10px;
+  font-weight: 700;
+  transition: 0.3s;
+}
+
+#start.primaryBtn:hover {
+  background: #00cc7a;
+  color: #000;
+}
+
+.primaryBtn {
+  background: #00ff99;
+  color: #000;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.primaryBtn:hover {
+  background: #00cc7a;
+}
+
+
+/* ===== PAGE TITLE ===== */
+h1 {
+  text-align: center;
+  color: #00ff99;
+  font-size: 26px;
+  font-weight: 700;
+  margin-bottom: 20px;
+  text-shadow: 0 0 12px rgba(0,255,153,0.4);
+}
+
+/* ===== BUTTONS ===== */
+button {
+  background: #444466;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 12px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+button:hover {
+  background: #00ff99;
+  color: #000;
+  box-shadow: 0 0 12px rgba(0,255,153,0.5);
+}
+
+/* ===== INPUTS & SELECTS ===== */
+input, select {
+  background: #1e1e2f;
+  color: white;
+  border: 1px solid #444466;
+  border-radius: 10px;
+  padding: 10px 12px;
+  width: 100%;
+  margin-top: 8px;
+  box-sizing: border-box;
+  font-size: 14px;
+  transition: 0.2s;
+}
+
+input:focus, select:focus {
+  outline: none;
+  border-color: #00ff99;
+  box-shadow: 0 0 8px #00ff99;
+}
+
+/* ===== CHECKBOX ===== */
+input[type="checkbox"] {
+  transform: scale(1.2);
+  margin-left: 5px;
+  cursor: pointer;
+}
+
+/* ===== TABLE PANEL ===== */
+#setupTableContainer {
+  margin-top: 20px;
+  padding: 15px;
+  background: #1e1e2f;
+  border-radius: 16px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.5);
+  overflow-x: auto;
+}
+
+/* ===== TABLE STYLING ===== */
+#setupTableContainer table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  border-radius: 10px;
+  min-width: 1200px; /* sok oszlop */
+}
+
+#setupTableContainer th {
+  position: sticky;
+  top: 0;
+  background: linear-gradient(180deg, #00ff99, #00cc7a);
+  color: white;
+  font-weight: 700;
+  padding: 10px;
+  text-align: center;
+  border-bottom: 2px solid #00ff99;
+  white-space: nowrap;
+  z-index: 2;
+}
+
+#setupTableContainer td {
+  padding: 8px 10px;
+  text-align: center; 
+  border-bottom: 1px solid #333355;
+  white-space: nowrap;
+}
+
+#setupTableContainer tbody tr:hover {
+  background: #2f2f50;
+}
+
+#setupTableContainer tbody tr:has(input[type="checkbox"]:checked) {
+  background: rgba(0, 255, 153, 0.15);
+  box-shadow: inset 4px 0 0 #00ff99;
+}
+
+#setupTableContainer input[type="checkbox"] {
+  appearance: none;
+  width: 16px;
+  height: 16px;
+  border: 2px solid #00ff99;
+  border-radius: 4px;
+  background: #1e1e2f;
+  position: relative;
+  display: inline-flex; /* ⬅ fontos */
+  align-items: center;
+  justify-content: center;
+}
+
+#setupTableContainer input[type="checkbox"]:checked {
+  background: #00ff99;
+  box-shadow: 0 0 8px #00ff99;
+}
+
+#setupTableContainer input[type="checkbox"]:checked::after {
+  content: "✓";
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  font-weight: bold;
+  color: #1e1e2f;
+}
+
+
+/* ===== EVEN ROW ===== */
+#setupTableContainer tbody tr:nth-child(even) {
+  background: #24243a;
+}
+
+/* ===== SCROLLBAR ===== */
+#setupTableContainer::-webkit-scrollbar {
+  height: 8px;
+  width: 8px;
+}
+
+#setupTableContainer::-webkit-scrollbar-thumb {
+  background: #00ff99;
+  border-radius: 4px;
+}
+
+#setupTableContainer::-webkit-scrollbar-track {
+  background: #1e1e2f;
+}
+
+/* Fő konténer */
+.setupcartrackselector {
+    display: flex;
+    flex-direction: column; /* Felül gombok, alul tábla */
+    gap: 20px; /* kis távolság a részek között */
+    padding: 15px;
+    background: #2a2a40;
+    border-radius: 16px;
+    color: white;
+}
+
+/* Felső rész: gombok + select + kereső */
+.setupbuttons {
+    display: flex;
+    gap: 12px; /* kis távolság az elemek között */
+    flex-wrap: wrap; /* kisebb képernyőn lecsúszik */
+    align-items: center;
+}
+
+.setupselectors {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+}
+
+.setupsearchbox {
+    display: flex;
+    align-items: center; /* függőleges középre igazítás */
+    gap: 8px; /* kis távolság a label és input között */
+}
+
+/* Select és kereső inputok */
+.setupselectors select,
+.setupsearchbox input {
+    min-width: 150px;
+    margin: 0px;
+    max-width: 250px;
+}
+
+/* Gombok */
+button {
+    white-space: nowrap;
+}
+
+/* Tábla konténer */
+.carsetupdisplay {
+    flex: 1; /* vegye fel a maradék helyet */
+    overflow-x: auto; /* vízszintes görgetés a sok oszlop miatt */
+}
+.editor-row {
+    display: grid;
+    grid-template-columns: 250px 1fr;
+    gap: 10px;
+    margin-bottom: 8px;
+}
+
+/* MODAL HÁTTÉR */
+.setupeditor {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.75);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+}
+
+/* MODAL ABLAK */
+.editorcontent {
+    background: #1e1e2f;
+    color: white;
+    width: 85%;
+    max-width: 1100px;
+    max-height: 85vh;
+    overflow-y: auto;
+    padding: 15px;
+    border-radius: 16px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.6),
+                inset 0 0 0 1px #3a3a60;
+}
+.editorcontent h2 {
+    margin: 0 0 15px 0;
+    padding: 12px;
+    background: linear-gradient(180deg, #00ff99, #00cc7a);
+    border-radius: 10px;
+    color: white;
+    font-weight: 700;
+    text-align: center;
+}
+.editor-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    margin: 10px 0 20px 0;
+}
+
+/* GOMB SOR */
+.editor-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+/* EDITOR MEZŐK */
+.editor-row {
+    display: grid;
+    grid-template-columns: 320px 1fr;
+    align-items: center;
+    padding: 10px 12px;
+    border-bottom: 1px solid #333355;
+}
+
+.editor-row:nth-child(even) {
+    background: #24243a;
+}
+
+.editor-row:hover {
+    background: #2f2f50;
+}
+.editor-row label {
+    font-weight: 700;
+    color: #00ff99;
+    white-space: nowrap;
+}
+
+.editor-row input {
+    background: #1e1e2f;
+    border: 1px solid #444466;
+    border-radius: 8px;
+    padding: 8px 10px;
+    color: white;
+    font-size: 14px;
+}
+
+.editor-row input:focus {
+    outline: none;
+    border-color: #00ff99;
+    box-shadow: 0 0 8px rgba(0,255,153,0.6);
+}
+
+.editor-row input[readonly] {
+    opacity: 0.6;
+    cursor: not-allowed;
+    background: #1a1a2a;
+}
